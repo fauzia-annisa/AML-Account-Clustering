@@ -7,6 +7,7 @@ by Müller and Guido (O'Reilly).
 ## Data
 `LI-Small_accounts.csv` from IBM Transactions for Anti Money Laundering (synthetic data).
 [Dataset on Kaggle](https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml)
+
 Data license: CDLA-Sharing-1.0
 
 ## Method
